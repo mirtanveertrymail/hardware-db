@@ -1,0 +1,14 @@
+{
+  "G31": { "max_ram": "4 GB", "type": "DDR2/DDR3" },
+  "945": { "max_ram": "4 GB", "type": "DDR2" },
+  "G41": { "max_ram": "8 GB", "type": "DDR3" },
+  "P35": { "max_ram": "8 GB", "type": "DDR2/DDR3" },
+  "P45": { "max_ram": "16 GB", "type": "DDR2/DDR3" },
+  "X48": { "max_ram": "16 GB", "type": "DDR3" },
+
+  "HM65": { "max_ram": "16 GB", "type": "DDR3" },
+  "QM67": { "max_ram": "16 GB", "type": "DDR3" },
+  "HM170": { "max_ram": "32 GB", "type": "DDR4" },
+  "HM370": { "max_ram": "64 GB", "type": "DDR4" },
+  "B360": { "max_ram": "64 GB", "type": "DDR4" }
+}

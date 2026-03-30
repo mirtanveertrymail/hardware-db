@@ -1,0 +1,19 @@
+{
+  "LENOVO": {
+    "20HF": { "max_ram": "32 GB", "type": "DDR4" },
+    "20HD": { "max_ram": "32 GB", "type": "DDR4" },
+    "20L5": { "max_ram": "16 GB", "type": "DDR4" },
+    "20KH": { "max_ram": "64 GB", "type": "DDR4" },
+    "20XW": { "max_ram": "64 GB", "type": "DDR4" }
+  },
+  "HP": {
+    "HP 15": { "max_ram": "16 GB", "type": "DDR4" },
+    "ELITEBOOK 840 G3": { "max_ram": "32 GB", "type": "DDR4" },
+    "PROBOOK 450 G5": { "max_ram": "32 GB", "type": "DDR4" }
+  },
+  "DELL": {
+    "OPTIPLEX 3020": { "max_ram": "16 GB", "type": "DDR3" },
+    "OPTIPLEX 7040": { "max_ram": "32 GB", "type": "DDR4" },
+    "LATITUDE 7490": { "max_ram": "32 GB", "type": "DDR4" }
+  }
+}
